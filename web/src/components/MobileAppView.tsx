@@ -301,28 +301,6 @@ export const MobileAppView: React.FC<MobileAppViewProps> = ({ onBackToWebsite, i
             <ArrowLeft size={16} />
             <span>specs</span>
           </button>
-          <span style={{ color: 'var(--sketch-color-line)' }}>|</span>
-          <span style={{
-            fontFamily: 'var(--sketch-typography-display-face)',
-            fontSize: '22px',
-            fontWeight: 700,
-            color: 'var(--sketch-color-ink)'
-          }}>
-            Distee ✎ working sheet
-          </span>
-        </div>
-
-        <div style={{
-          backgroundColor: 'var(--sketch-color-highlight)',
-          border: '1px solid var(--sketch-color-line)',
-          borderRadius: '4px',
-          padding: '2px 8px',
-          fontSize: '15px',
-          fontFamily: 'var(--sketch-typography-reading-face)',
-          color: 'var(--sketch-color-annotation)',
-          transform: 'rotate(-1.5deg)'
-        }}>
-          ● cloud live
         </div>
       </header>
 
